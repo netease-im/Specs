@@ -30,7 +30,9 @@
       "name": "NOS",
       "vendored_frameworks": "NELocalConversationUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/NOS": [],
+        "NEChatKit/NOS": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/NOS": [
           "10.9.79"
         ],
@@ -43,20 +45,22 @@
       "name": "NOS_Special",
       "vendored_frameworks": "NELocalConversationUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/NOS_Special": [],
+        "NEChatKit/NOS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/NOS_Special": [
           "10.9.79"
         ],
-        "MJRefresh": [
-          "3.7.5"
-        ]
+        "MJRefresh": []
       }
     },
     {
       "name": "FCS",
       "vendored_frameworks": "NELocalConversationUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/FCS": [],
+        "NEChatKit/FCS": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/FCS": [
           "10.9.79"
         ],
@@ -69,13 +73,13 @@
       "name": "FCS_Special",
       "vendored_frameworks": "NELocalConversationUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/FCS_Special": [],
+        "NEChatKit/FCS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/FCS_Special": [
           "10.9.79"
         ],
-        "MJRefresh": [
-          "3.7.5"
-        ]
+        "MJRefresh": []
       }
     }
   ],
