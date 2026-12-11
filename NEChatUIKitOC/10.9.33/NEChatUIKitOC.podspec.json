@@ -32,15 +32,21 @@
         "NEChatKit/NOS": [
           "10.9.79"
         ],
-        "NEBaseUIKitOC/NOS": [],
+        "NEBaseUIKitOC/NOS": [
+          "10.9.33"
+        ],
         "MJRefresh": [
           "3.7.5"
         ],
         "SDWebImage": [
           "5.20.1"
         ],
-        "SDWebImageWebPCoder": [],
-        "SDWebImageSVGKitPlugin": []
+        "SDWebImageWebPCoder": [
+          "0.15.0"
+        ],
+        "SDWebImageSVGKitPlugin": [
+          "1.4.0"
+        ]
       }
     },
     {
@@ -50,13 +56,11 @@
         "NEChatKit/NOS_Special": [
           "10.9.79"
         ],
-        "NEBaseUIKitOC/NOS_Special": [],
-        "MJRefresh": [
-          "3.7.5"
+        "NEBaseUIKitOC/NOS_Special": [
+          "10.9.33"
         ],
-        "SDWebImage": [
-          "5.20.1"
-        ],
+        "MJRefresh": [],
+        "SDWebImage": [],
         "SDWebImageWebPCoder": [],
         "SDWebImageSVGKitPlugin": []
       }
@@ -68,15 +72,21 @@
         "NEChatKit/FCS": [
           "10.9.79"
         ],
-        "NEBaseUIKitOC/FCS": [],
+        "NEBaseUIKitOC/FCS": [
+          "10.9.33"
+        ],
         "MJRefresh": [
           "3.7.5"
         ],
         "SDWebImage": [
           "5.20.1"
         ],
-        "SDWebImageWebPCoder": [],
-        "SDWebImageSVGKitPlugin": []
+        "SDWebImageWebPCoder": [
+          "0.15.0"
+        ],
+        "SDWebImageSVGKitPlugin": [
+          "1.4.0"
+        ]
       }
     },
     {
@@ -86,13 +96,11 @@
         "NEChatKit/FCS_Special": [
           "10.9.79"
         ],
-        "NEBaseUIKitOC/FCS_Special": [],
-        "MJRefresh": [
-          "3.7.5"
+        "NEBaseUIKitOC/FCS_Special": [
+          "10.9.33"
         ],
-        "SDWebImage": [
-          "5.20.1"
-        ],
+        "MJRefresh": [],
+        "SDWebImage": [],
         "SDWebImageWebPCoder": [],
         "SDWebImageSVGKitPlugin": []
       }
