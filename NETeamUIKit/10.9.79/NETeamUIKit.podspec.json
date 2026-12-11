@@ -33,7 +33,9 @@
         "NEChatUIKit": [
           "10.9.79"
         ],
-        "NEChatKit/NOS": [],
+        "NEChatKit/NOS": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/NOS": [
           "10.9.79"
         ]
@@ -46,7 +48,9 @@
         "NEChatUIKit/NOS_Special": [
           "10.9.79"
         ],
-        "NEChatKit/NOS_Special": [],
+        "NEChatKit/NOS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/NOS_Special": [
           "10.9.79"
         ]
@@ -59,7 +63,9 @@
         "NEChatUIKit/FCS": [
           "10.9.79"
         ],
-        "NEChatKit/FCS": [],
+        "NEChatKit/FCS": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/FCS": [
           "10.9.79"
         ]
@@ -72,7 +78,9 @@
         "NEChatUIKit/FCS_Special": [
           "10.9.79"
         ],
-        "NEChatKit/FCS_Special": [],
+        "NEChatKit/FCS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/FCS_Special": [
           "10.9.79"
         ]
