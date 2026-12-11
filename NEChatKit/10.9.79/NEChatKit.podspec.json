@@ -36,7 +36,9 @@
         "NIMSDK_LITE/FTS": [
           "10.11.5"
         ],
-        "YXAlog": []
+        "YXAlog": [
+          "2.0.1"
+        ]
       }
     },
     {
@@ -58,7 +60,9 @@
         "NIMSDK_LITE/FTS": [
           "10.11.5"
         ],
-        "YXAlog": []
+        "YXAlog": [
+          "2.0.1"
+        ]
       }
     },
     {
