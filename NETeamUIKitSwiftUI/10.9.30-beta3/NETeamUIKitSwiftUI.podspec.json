@@ -30,7 +30,9 @@
       "name": "NOS",
       "vendored_frameworks": "NETeamUIKitSwiftUI.xcframework",
       "dependencies": {
-        "NEChatKit/NOS": [],
+        "NEChatKit/NOS": [
+          "10.9.79"
+        ],
         "NEBaseUIKitSwiftUI": [
           "10.9.30-beta3"
         ]
@@ -40,7 +42,9 @@
       "name": "NOS_Special",
       "vendored_frameworks": "NETeamUIKitSwiftUI.xcframework",
       "dependencies": {
-        "NEChatKit/NOS_Special": [],
+        "NEChatKit/NOS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKitSwiftUI": [
           "10.9.30-beta3"
         ]
@@ -50,7 +54,9 @@
       "name": "FCS",
       "vendored_frameworks": "NETeamUIKitSwiftUI.xcframework",
       "dependencies": {
-        "NEChatKit/FCS": [],
+        "NEChatKit/FCS": [
+          "10.9.79"
+        ],
         "NEBaseUIKitSwiftUI": [
           "10.9.30-beta3"
         ]
@@ -60,7 +66,9 @@
       "name": "FCS_Special",
       "vendored_frameworks": "NETeamUIKitSwiftUI.xcframework",
       "dependencies": {
-        "NEChatKit/FCS_Special": [],
+        "NEChatKit/FCS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKitSwiftUI": [
           "10.9.30-beta3"
         ]
