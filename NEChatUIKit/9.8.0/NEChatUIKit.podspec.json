@@ -40,8 +40,12 @@
         "MJRefresh": [
           "3.7.5"
         ],
-        "SDWebImageWebPCoder": [],
-        "SDWebImageSVGKitPlugin": [],
+        "SDWebImageWebPCoder": [
+          "0.11.0"
+        ],
+        "SDWebImageSVGKitPlugin": [
+          "1.4.0"
+        ],
         "lottie-ios": [
           "2.5.3"
         ]
@@ -76,8 +80,12 @@
         "MJRefresh": [
           "3.7.5"
         ],
-        "SDWebImageWebPCoder": [],
-        "SDWebImageSVGKitPlugin": [],
+        "SDWebImageWebPCoder": [
+          "0.11.0"
+        ],
+        "SDWebImageSVGKitPlugin": [
+          "1.4.0"
+        ],
         "lottie-ios": [
           "2.5.3"
         ]
