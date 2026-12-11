@@ -13,7 +13,9 @@
   },
   "swift_versions": "5.0",
   "dependencies": {
-    "NEAdaptiveUIKit": []
+    "NEAdaptiveUIKit": [
+      "10.9.79"
+    ]
   },
   "source": {
     "http": "https://yx-web-nosdn.netease.im/xkit/IMUIKit/10.9.79/1796716444/NEChatUIKit_iOS_v10.9.79.framework.zip?download=NEChatUIKit_iOS_v10.9.79.framework.zip"
@@ -33,28 +35,34 @@
       "name": "NOS",
       "vendored_frameworks": "NEChatUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/NOS": [],
+        "NEChatKit/NOS": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/NOS": [
           "10.9.79"
         ],
         "MJRefresh": [
           "3.7.5"
         ],
-        "SDWebImageWebPCoder": [],
-        "SDWebImageSVGKitPlugin": []
+        "SDWebImageWebPCoder": [
+          "0.15.0"
+        ],
+        "SDWebImageSVGKitPlugin": [
+          "1.4.0"
+        ]
       }
     },
     {
       "name": "NOS_Special",
       "vendored_frameworks": "NEChatUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/NOS_Special": [],
+        "NEChatKit/NOS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/NOS_Special": [
           "10.9.79"
         ],
-        "MJRefresh": [
-          "3.7.5"
-        ],
+        "MJRefresh": [],
         "SDWebImageWebPCoder": [],
         "SDWebImageSVGKitPlugin": []
       }
@@ -63,28 +71,34 @@
       "name": "FCS",
       "vendored_frameworks": "NEChatUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/FCS": [],
+        "NEChatKit/FCS": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/FCS": [
           "10.9.79"
         ],
         "MJRefresh": [
           "3.7.5"
         ],
-        "SDWebImageWebPCoder": [],
-        "SDWebImageSVGKitPlugin": []
+        "SDWebImageWebPCoder": [
+          "0.15.0"
+        ],
+        "SDWebImageSVGKitPlugin": [
+          "1.4.0"
+        ]
       }
     },
     {
       "name": "FCS_Special",
       "vendored_frameworks": "NEChatUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/FCS_Special": [],
+        "NEChatKit/FCS_Special": [
+          "10.9.79"
+        ],
         "NEBaseUIKit/FCS_Special": [
           "10.9.79"
         ],
-        "MJRefresh": [
-          "3.7.5"
-        ],
+        "MJRefresh": [],
         "SDWebImageWebPCoder": [],
         "SDWebImageSVGKitPlugin": []
       }
