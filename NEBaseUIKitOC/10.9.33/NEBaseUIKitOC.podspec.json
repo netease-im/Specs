@@ -52,12 +52,8 @@
         "NEChatKit/NOS_Special": [
           "10.9.79"
         ],
-        "SDWebImage": [
-          "5.20.1"
-        ],
-        "lottie-ios": [
-          "2.5.3"
-        ]
+        "SDWebImage": [],
+        "lottie-ios": []
       }
     },
     {
@@ -82,12 +78,8 @@
         "NEChatKit/FCS_Special": [
           "10.9.79"
         ],
-        "SDWebImage": [
-          "5.20.1"
-        ],
-        "lottie-ios": [
-          "2.5.3"
-        ]
+        "SDWebImage": [],
+        "lottie-ios": []
       }
     }
   ]
