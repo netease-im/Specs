@@ -30,15 +30,21 @@
       "name": "NOS",
       "vendored_frameworks": "NEBaseUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/NOS": [],
-        "SDWebImage": []
+        "NEChatKit/NOS": [
+          "10.9.79"
+        ],
+        "SDWebImage": [
+          "5.20.1"
+        ]
       }
     },
     {
       "name": "NOS_Special",
       "vendored_frameworks": "NEBaseUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/NOS_Special": [],
+        "NEChatKit/NOS_Special": [
+          "10.9.79"
+        ],
         "SDWebImage": []
       }
     },
@@ -46,15 +52,21 @@
       "name": "FCS",
       "vendored_frameworks": "NEBaseUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/FCS": [],
-        "SDWebImage": []
+        "NEChatKit/FCS": [
+          "10.9.79"
+        ],
+        "SDWebImage": [
+          "5.20.1"
+        ]
       }
     },
     {
       "name": "FCS_Special",
       "vendored_frameworks": "NEBaseUIKit.xcframework",
       "dependencies": {
-        "NEChatKit/FCS_Special": [],
+        "NEChatKit/FCS_Special": [
+          "10.9.79"
+        ],
         "SDWebImage": []
       }
     }
