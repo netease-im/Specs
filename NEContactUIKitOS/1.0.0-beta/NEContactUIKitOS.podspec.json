@@ -1,0 +1,47 @@
+{
+  "name": "NEContactUIKitOS",
+  "version": "1.0.0-beta",
+  "summary": "NE Contact UIKit Overseas",
+  "homepage": "https://yunxin.163.com",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": "yunxin engineering department",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "swift_versions": "5.0",
+  "source": {
+    "http": "https://yx-web-nosdn.netease.im/xkit/IMUIKitOverseas/1.0.0-beta/1798105790/NEContactUIKitOS_iOS_v1.0.0-beta.framework.zip?download=NEContactUIKitOS_iOS_v1.0.0-beta.framework.zip"
+  },
+  "default_subspecs": "FCS",
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES",
+    "APPLICATION_EXTENSION_API_ONLY": "NO",
+    "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
+    "CLANG_ENABLE_EXPLICIT_MODULES": "NO",
+    "SWIFT_VERSION": "5.0"
+  },
+  "subspecs": [
+    {
+      "name": "FCS",
+      "vendored_frameworks": "NEContactUIKitOS.xcframework",
+      "dependencies": {
+        "NEChatCoreKitOS/FCS": [
+          "1.0.0-beta"
+        ]
+      }
+    },
+    {
+      "name": "FCS_Special",
+      "vendored_frameworks": "NEContactUIKitOS.xcframework",
+      "dependencies": {
+        "NEChatCoreKitOS/FCS_Special": [
+          "1.0.0-beta"
+        ]
+      }
+    }
+  ],
+  "swift_version": "5.0"
+}
