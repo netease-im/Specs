@@ -13,7 +13,7 @@
   },
   "swift_versions": "5.0",
   "source": {
-    "http": "https://yx-web-nosdn.netease.im/xkit/IMUIKitOverseas/1.0.0-beta/1798105791/NEConversationUIKitOS_iOS_v1.0.0-beta.framework.zip?download=NEConversationUIKitOS_iOS_v1.0.0-beta.framework.zip"
+    "http": "https://yx-web-nosdn.netease.im/xkit/IMUIKitOverseas/1.0.0-beta/1798109663/NEConversationUIKitOS_iOS_v1.0.0-beta.framework.zip?download=NEConversationUIKitOS_iOS_v1.0.0-beta.framework.zip"
   },
   "default_subspecs": "FCS",
   "pod_target_xcconfig": {
