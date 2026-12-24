@@ -1,0 +1,67 @@
+{
+  "name": "NEChatCoreKitOS",
+  "version": "1.0.0-beta",
+  "summary": "Netease Yunxin IM UIKit Overseas Core Kit",
+  "homepage": "https://yunxin.163.com",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": "yunxin engineering department",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "swift_versions": "5.0",
+  "source": {
+    "http": "https://yx-web-nosdn.netease.im/xkit/IMUIKitOverseas/1.0.0-beta/1798105786/NEChatCoreKitOS_iOS_v1.0.0-beta.framework.zip?download=NEChatCoreKitOS_iOS_v1.0.0-beta.framework.zip"
+  },
+  "default_subspecs": "FCS",
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES",
+    "APPLICATION_EXTENSION_API_ONLY": "NO",
+    "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
+    "CLANG_ENABLE_EXPLICIT_MODULES": "NO",
+    "SWIFT_VERSION": "5.0"
+  },
+  "subspecs": [
+    {
+      "name": "FCS",
+      "vendored_frameworks": "NEChatCoreKitOS.xcframework",
+      "frameworks": [
+        "UIKit",
+        "Combine",
+        "Security"
+      ],
+      "dependencies": {
+        "NIMSDK_LITE/FCS": [
+          "10.11.5"
+        ],
+        "NIMSDK_LITE/FTS": [
+          "10.11.5"
+        ],
+        "YXAlog": [
+          "2.0.1"
+        ],
+        "SDWebImage": [
+          "5.21.7"
+        ]
+      }
+    },
+    {
+      "name": "FCS_Special",
+      "vendored_frameworks": "NEChatCoreKitOS.xcframework",
+      "frameworks": [
+        "UIKit",
+        "Combine",
+        "Security"
+      ],
+      "dependencies": {
+        "NIMSDK_LITE/FCS": [],
+        "NIMSDK_LITE/FTS": [],
+        "YXAlog": [],
+        "SDWebImage": []
+      }
+    }
+  ],
+  "swift_version": "5.0"
+}
